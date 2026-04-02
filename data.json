@@ -1,0 +1,6 @@
+[{"item_id":"local1","title":"Hard Drive Item 1","price":25.5,"url":"http://local.com/1","scraped_at":"2026-04-03T02:25:04.558388"},
+{"item_id":"local2","title":"Hard Drive Item 2","price":88.9899999999999948,"url":"http://local.com/2","scraped_at":"2026-04-03T02:25:04.558388"},
+{"item_id":"your1","title":"Product A","price":19.9899999999999984,"url":"http://yourdrive.com/a.csv","scraped_at":"2026-04-03T02:25:04.558388"},
+{"item_id":"your2","title":"Product B","price":49.5,"url":"http://yourdrive.com/b.csv","scraped_at":"2026-04-03T02:25:04.558388"},
+{"item_id":"web0_1775145304","title":"Example Domain","price":10.0,"url":"https://example.com","scraped_at":"2026-04-03T02:25:04.536974"},
+{"item_id":"web1_1775145304","title":"Example Domain","price":25.5,"url":"https://example.com","scraped_at":"2026-04-03T02:25:04.537023"}]
